@@ -23,7 +23,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/wasapaso/sdk"
+    "url": "https://github.com/victalejo/wasapaso-node-sdk"
   },
   "files": [
     "dist",
