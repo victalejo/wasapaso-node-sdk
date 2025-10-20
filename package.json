@@ -1,6 +1,6 @@
 {
   "name": "wasapaso-sdk",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "SDK oficial de Node.js/TypeScript para la API de Wasapaso",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
