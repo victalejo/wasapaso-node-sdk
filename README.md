@@ -1,5 +1,11 @@
 # Wasapaso SDK for Node.js
 
+[![NPM Version](https://img.shields.io/npm/v/wasapaso-sdk?style=flat-square)](https://www.npmjs.com/package/wasapaso-sdk)
+[![NPM Downloads](https://img.shields.io/npm/dm/wasapaso-sdk?style=flat-square)](https://www.npmjs.com/package/wasapaso-sdk)
+[![License](https://img.shields.io/npm/l/wasapaso-sdk?style=flat-square)](https://github.com/wasapaso/sdk/blob/main/LICENSE)
+[![TypeScript](https://img.shields.io/badge/TypeScript-Ready-blue?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
+[![GitHub Stars](https://img.shields.io/github/stars/wasapaso/sdk?style=flat-square)](https://github.com/wasapaso/sdk)
+
 SDK oficial de Node.js/TypeScript con soporte completo de tipos para la API de Wasapaso.
 
 ## Instalación
