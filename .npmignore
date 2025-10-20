@@ -1,0 +1,30 @@
+# Source files
+src/
+examples/
+*.ts
+!*.d.ts
+
+# Config files
+tsconfig.json
+.editorconfig
+
+# Development
+node_modules/
+.vscode/
+.idea/
+
+# Tests
+test/
+*.test.ts
+*.spec.ts
+
+# Documentation
+docs/
+
+# Git
+.git/
+.gitignore
+
+# Misc
+*.log
+.DS_Store
