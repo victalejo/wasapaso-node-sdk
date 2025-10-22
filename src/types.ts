@@ -10,21 +10,24 @@
 export type SessionStatus = 'STOPPED' | 'STARTING' | 'SCAN_QR_CODE' | 'WORKING' | 'FAILED';
 
 export interface Session {
-  _id: string;
-  userId: string;
+  _id?: string;
+  id?: string;
+  userId?: string;
   name: string;
-  wahaSessionName: string;
+  wahaSessionName?: string;
+  sessionName?: string;
   status: SessionStatus;
   phoneNumber?: string;
-  isPaid: boolean;
+  isPaid?: boolean;
   expiresAt?: string;
-  messageCount: number;
-  keywordNotificationsEnabled: boolean;
+  messageCount?: number;
+  keywordNotificationsEnabled?: boolean;
   metadata?: Record<string, any>;
   customWebhook?: string | null;
+  webhookUrl?: string | null;
   webhookEvents?: string[];
   createdAt: string;
-  updatedAt: string;
+  updatedAt?: string;
 }
 
 export interface CreateSessionOptions {

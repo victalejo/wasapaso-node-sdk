@@ -47,10 +47,32 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 - Source maps para debugging
 - Declaraciones de tipos (.d.ts) generadas automáticamente
 
+## [1.0.2] - 2025-10-22
+
+### Añadido
+- Suite completa de tests (69 tests en total)
+  - 55 tests unitarios con cobertura completa
+  - 14 tests de integración con API real
+- Configuración de Jest con TypeScript
+- Tests para WasapasoClient, Sessions y Messages modules
+- Tests de manejo de errores y reintentos
+- Documentación de testing en README
+
+### Corregido
+- Tipos de Session actualizados para ser compatibles con respuesta real de API
+  - Soporte para campos `id` y `_id`
+  - Soporte para `sessionName` y `wahaSessionName`
+  - Campos opcionales para mejor compatibilidad
+- Tipos más flexibles para webhook URL y metadata
+
+### Mejorado
+- Scripts de npm para ejecutar tests unitarios e integración por separado
+- Archivo .gitignore actualizado para excluir archivos de test con API keys
+- Manejo de errores mejorado en tests de integración
+
 ## [Unreleased]
 
 ### Planeado
-- Tests unitarios y de integración
 - Sistema de caché para reducir llamadas API
 - Soporte para más tipos de mensajes (polls, ubicación, contactos)
 - Cliente de streaming para eventos en tiempo real

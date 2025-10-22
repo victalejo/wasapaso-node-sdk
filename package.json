@@ -1,13 +1,17 @@
 {
   "name": "wasapaso-sdk",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "SDK oficial de Node.js/TypeScript para la API de Wasapaso",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
     "build": "tsc",
     "prepublishOnly": "npm run build",
-    "test": "echo \"No tests specified yet\" && exit 0",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "test:unit": "jest --testPathIgnorePatterns=__tests__/integration",
+    "test:integration": "jest __tests__/integration",
     "verify": "node verify.js",
     "test-import": "node test-import.js"
   },
@@ -33,7 +37,13 @@
     "axios": "^1.7.9"
   },
   "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/nock": "^10.0.3",
     "@types/node": "^22.13.1",
+    "dotenv": "^17.2.3",
+    "jest": "^30.2.0",
+    "nock": "^14.0.10",
+    "ts-jest": "^29.4.5",
     "typescript": "^5.7.3"
   },
   "engines": {
